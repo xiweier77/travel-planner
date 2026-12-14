@@ -1,6 +1,0 @@
-split,mode,reason,count
-medium,no_handoff,missing_plan,1
-human,multi,missing_plan,1
-human,no_handoff,missing_plan,1
-overall,multi,missing_plan,1
-overall,no_handoff,missing_plan,2
