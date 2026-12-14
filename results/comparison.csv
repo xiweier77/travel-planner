@@ -1,0 +1,5 @@
+split,single_measured_pct,single_sd,full_reported_pct,gap_pp
+easy,86.7,0.0,85.6,-1.1
+medium,60.0,8.8,76.7,16.7
+human,64.4,11.7,72.0,7.6
+overall,70.4,,78.1,7.7
