@@ -1,0 +1,13 @@
+split,mode_a,mode_b,n,wins_a,wins_b,ties,delta_a_minus_b_pp
+easy,single,multi,1,0,0,1,0.0
+easy,single,no_handoff,1,0,0,1,0.0
+easy,multi,no_handoff,1,0,0,1,0.0
+medium,single,multi,1,0,0,1,0.0
+medium,single,no_handoff,1,1,0,0,100.0
+medium,multi,no_handoff,1,1,0,0,100.0
+human,single,multi,1,1,0,0,100.0
+human,single,no_handoff,1,1,0,0,100.0
+human,multi,no_handoff,1,0,0,1,0.0
+overall,single,multi,3,1,0,2,33.3333
+overall,single,no_handoff,3,2,0,1,66.6667
+overall,multi,no_handoff,3,1,0,2,33.3333
